@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+
+            <div>
+                <h2>What's For Dinner</h2>
+                <p>Your daily meal inspiration</p>
+            </div>
+        </div>
+
+        <div class="nav-icons">
+            <button onclick="showFavorites()" title="Favorites">
+                <i class="fa-solid fa-bookmark"></i>
+            </button>
+
+            <button onclick="showHistory()" title="History">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </button>
+
+            <button onclick="showSettings()" title="Settings">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+<div class="avatar">
+    <img src="image/avatar-3.jpg" alt="My Profile">
+</div>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+
+        <section class="recipe-card">
+
+            <!-- Recipe Image -->
+            <div class="recipe-image">
+                <img id="recipeImage" src="" alt="Recipe">
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <span id="rating">4.9</span>
+                    <span id="reviews">(512 reviews)</span>
+                </div>
+
+                <div class="image-info">
+                    <div>
+                        <i class="fa-solid fa-clock"></i>
+                        <span id="prepTime">20 min</span>
+                        <small>Prep Time</small>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-fire"></i>
+                        <span id="cookTime">20 min</span>
+                        <small>Cook Time</small>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-users"></i>
+                        <span id="servings">4 people</span>
+                        <small>Servings</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe Details -->
+            <div class="recipe-content">
+
+                <div class="recipe-top">
+                    <div>
+                        <div class="tags">
+                            <span class="level" id="level">Intermediate</span>
+                            <span class="category" id="category">Italian</span>
+                        </div>
+
+                        <h1 id="recipeName">Margherita Pizza</h1>
+                        <p class="description" id="description"></p>
+                    </div>
+
+                    <div class="actions">
+                        <button onclick="toggleFavorite()" title="Save recipe">
+                            <i id="favoriteIcon" class="fa-regular fa-bookmark"></i>
+                        </button>
+
+                        <button onclick="shareRecipe()" title="Share recipe">
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="warning" id="warning">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <div>
+                        <strong>Extended Preparation Time</strong>
+                        <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                    </div>
+                </div>
+
+                <!-- Tabs -->
+                <div class="tabs">
+                    <button class="tab active" onclick="changeTab('ingredients',this)">
+                        <i class="fa-solid fa-list-check"></i>
+                        Ingredients
+                    </button>
+
+                    <button class="tab" onclick="changeTab('instructions',this)">
+                        <i class="fa-solid fa-book-open"></i>
+                        Instructions
+                    </button>
+
+                    <button class="tab" onclick="changeTab('nutrition',this)">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        Nutrition
+                    </button>
+
+                    <button class="tab" onclick="changeTab('tips',this)">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Chef's Tips
+                    </button>
+                </div>
+
+                <!-- Tab Content -->
+                <div id="tabContent" class="tab-content"></div>
+
+                <button class="next-btn" onclick="nextRecipe()">
+                    <i class="fa-solid fa-rotate"></i>
+                    Try Another Recipe
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
